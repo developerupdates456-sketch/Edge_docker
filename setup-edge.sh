@@ -76,6 +76,7 @@ USER_GH="Teampresence-production"
 
 AUTH=$(echo -n "${USER_GH}:${TOKEN_GH}" | base64)
 
+
 cat <<EOF > "$AUTH_FILE"
 {
   "auths": {
