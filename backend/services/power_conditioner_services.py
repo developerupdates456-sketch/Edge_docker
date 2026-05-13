@@ -473,7 +473,7 @@ class CloudConnector:
 
         try:
 
-            sock = socket.create_connection((ip, port), timeout=5)
+            sock = socket.create_connection((ip, port), timeout=30)
 
             sock.close()
 
